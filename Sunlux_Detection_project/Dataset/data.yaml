@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['boundary', 'empty', 'mark', 'unmarked']
+
+roboflow:
+  workspace: image-generation-tynmk
+  project: obj-final
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/image-generation-tynmk/obj-final/dataset/2
